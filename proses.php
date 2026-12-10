@@ -119,7 +119,7 @@ setcookie(
     'permohonan',
     json_encode($data),
     [
-        'expires' => time() + (7 * 24 * 60 * 60),
+        'expires' => time() + 180,
         'path' => '/',
         'httponly' => true,
         'samesite' => 'Lax'
