@@ -71,4 +71,4 @@ function error($field) {
     }
 }
 
-require 'borang.view.php'
+require 'borang.view.php';
